@@ -1,0 +1,12 @@
+.DS_Store
+.claude/
+
+# Binarios compilados
+cpp/sistema
+*.o
+*.out
+
+# Haskell
+*.hi
+
+# Prolog (no genera binarios normalmente)
